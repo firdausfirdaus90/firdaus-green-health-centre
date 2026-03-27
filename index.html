@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Firdaus Green Health Centre | Exceptional Care, Redefined Through Serenity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;400;700&family=Manrope:wght@200;300;400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#1b1c1a",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#141f05",
+              "on-tertiary-container": "#d1cece",
+              "on-primary": "#ffffff",
+              "surface-container-low": "#f5f3ef",
+              "secondary": "#566342",
+              "secondary-fixed-dim": "#becca3",
+              "surface-dim": "#dbdad6",
+              "surface-variant": "#e4e2de",
+              "tertiary": "#414140",
+              "inverse-on-surface": "#f2f0ed",
+              "primary-fixed-dim": "#b8cda8",
+              "surface": "#fbf9f5",
+              "surface-tint": "#516445",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "inverse-surface": "#30312e",
+              "on-primary-container": "#c0d5af",
+              "on-tertiary": "#ffffff",
+              "primary-fixed": "#d4e9c2",
+              "on-tertiary-fixed-variant": "#474746",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#e5e2e1",
+              "on-secondary-container": "#5a6745",
+              "primary": "#344529",
+              "surface-bright": "#fbf9f5",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#dae8be",
+              "tertiary-fixed-dim": "#c8c6c5",
+              "inverse-primary": "#b8cda8",
+              "on-primary-fixed": "#101f07",
+              "secondary-container": "#d7e5bb",
+              "surface-container-highest": "#e4e2de",
+              "on-tertiary-fixed": "#1c1b1b",
+              "outline": "#75786f",
+              "surface-container": "#efeeea",
+              "on-primary-fixed-variant": "#3a4c2f",
+              "surface-container-high": "#eae8e4",
+              "outline-variant": "#c5c8bd",
+              "primary-container": "#4b5d3f",
+              "background": "#fbf9f5",
+              "on-surface-variant": "#444840",
+              "tertiary-container": "#595858",
+              "on-surface": "#1b1c1a",
+              "on-secondary-fixed-variant": "#3f4b2c"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif JP", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+</script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 200, "GRAD" 0, "opsz" 24;
+    }
+    .washi-texture {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAfvz7LryPSiyFqtKgW2SqakpWaZWB3uOyHcAK8g8gkwmiWjTRnFPWAOvX1d6ZYJx6s3vLKGdNpdtGQwZHukzQXL10RzCZEPDEdoMAZYWJJbwKdQnf12RiL6XVHKyHQC16SsyeiPflZN53llgZoqfIt69pmTi-WVAdmL2xSwqohUBqdYPUD7O64dhaJm6pgEIv_phUADFuGQypDHcEx-4DT3x13kHnDQTWntaaDhRzHDhlr8rd_qjuhCDhU6XtXnQOkslt9po2IFqQ);
+        opacity: 0.03;
+        pointer-events: none;
+    }
+    .ink-underline {
+        border-bottom: 1px solid rgba(52, 69, 41, 0.2);
+    }
+    .ink-underline:focus {
+        border-bottom: 1px solid #344529;
+        outline: none;
+    }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#FBF9F5] dark:bg-stone-900">
+    <div class="flex justify-between items-center w-full px-10 py-6 max-w-screen-2xl mx-auto">
+        <div class="text-2xl font-light tracking-tighter text-[#344529] dark:text-[#FBF9F5] font-headline">
+            Firdaus Green Health Centre
+        </div>
+        <div class="hidden md:flex gap-12 font-['Noto_Serif_JP'] tracking-[0.15em] uppercase text-sm">
+            <a class="text-[#344529] dark:text-[#FBF9F5] border-b border-[#344529] pb-1 hover:opacity-70 transition-opacity duration-500" href="#hero">Home</a>
+            <a class="text-[#566342] dark:text-stone-400 hover:text-[#344529] transition-colors hover:opacity-70 transition-opacity duration-500" href="#services">Services</a>
+            <a class="text-[#566342] dark:text-stone-400 hover:text-[#344529] transition-colors hover:opacity-70 transition-opacity duration-500" href="#clinics">Clinics</a>
+            <a class="text-[#566342] dark:text-stone-400 hover:text-[#344529] transition-colors hover:opacity-70 transition-opacity duration-500" href="#philosophy">About</a>
+        </div>
+        <button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label uppercase tracking-widest text-xs hover:opacity-90 transition-all duration-500">
+            Book Appointment
+        </button>
+    </div>
+    <div class="bg-[#F5F3EF] dark:bg-stone-800 h-[1px] w-full"></div>
+</nav>
+
+<main class="relative">
+
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden pt-20" id="hero">
+    <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover" alt="Minimalist wellness interior with light wood, soft morning sunlight and calming atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEpBVguQ_tHCeyK3_7ebseCI-GgRxRk-K27-FrhFq1-SHviSWZEqMOw4dfvsg9Re9hlSYXBM1s-i-WnkJN0GbyPbO_c6Qsi4fcNCEitoilIt-ArzpaegT9YEsSncCWIJTXdS-5Eax5JI4XZmCmlmSfzXm0n4ch6jCMklh_kTtxRaYBF8rc9UGavpPRqpFr_vxw1Npn_Bl0zg001XV7BA1zb2R6BsOdghwc2IsfqFSBumILzBpBKRL8nzv40cGfN_dO4VIhFfXKcUE"/>
+        <div class="absolute inset-0 bg-surface/40 backdrop-blur-[2px]"></div>
+    </div>
+    <div class="container mx-auto px-10 relative z-10 grid md:grid-cols-2 gap-10">
+        <div class="flex flex-col justify-center">
+            <span class="font-label uppercase tracking-[0.4em] text-secondary text-xs mb-6 block">The Art of Wellbeing</span>
+            <h1 class="font-headline text-5xl md:text-7xl lg:text-8xl leading-tight text-primary mb-10 font-light">
+                Exceptional Care, <br/>
+                <span class="italic font-normal">Redefined</span> Through <br/>
+                Serenity.
+            </h1>
+            <div class="max-w-md">
+                <p class="text-on-surface-variant text-lg leading-relaxed font-light mb-12">
+                    A sanctuary where modern medicine meets ancient tranquility. At Firdaus Green Health Centre, we invite you to experience health not as a series of symptoms, but as a rhythmic ritual of balance.
+                </p>
+                <a class="inline-flex items-center group" href="#services">
+                    <span class="w-16 h-[1px] bg-primary mr-4 group-hover:w-24 transition-all duration-700"></span>
+                    <span class="font-label uppercase tracking-widest text-sm text-primary">Begin Your Journey</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 1: The Clinical Zen -->
+<section class="py-32 bg-surface" id="philosophy">
+    <div class="max-w-screen-xl mx-auto px-10">
+        <div class="grid md:grid-cols-12 gap-16 items-start">
+            <div class="md:col-span-5 relative">
+                <img class="w-full aspect-[3/4] object-cover rounded-lg" alt="Calming wellness space with natural materials and soft light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaBIrsbp2I2czuksTMHjVdUmLMPNzy9xmpUqO5dhtpMXvQMtT4OkjQFndEUuPNqwIjiUP1L5Qy_ClECFAzqdsxYspT8p6mrDSQjhnr47ux3v3qypoFVXLichQBBgSRjh6GfSN3btNeFsWRS0B7Fm6iUJhFfumd_sWC_p64O7CnrfwobB4lMyaGpA2OkIj_7DrKaadOMf9JDDwKDPqOD5RfY3WzicrokJ5cuyuA-k1YH75hO0CvXmj1i7Ae2Z9TsgazEQWkJQr2Mfg"/>
+                <div class="absolute -bottom-10 -right-10 bg-surface-container-low p-12 hidden md:block border border-outline-variant/20">
+                    <span class="font-headline text-4xl text-primary italic">Ma</span>
+                </div>
+            </div>
+            <div class="md:col-span-7 pt-12">
+                <h2 class="font-headline text-4xl md:text-5xl text-primary mb-12 leading-snug">Our Philosophy</h2>
+                <div class="space-y-16">
+                    <div class="flex gap-8 items-start">
+                        <span class="text-primary font-headline text-2xl opacity-40">01</span>
+                        <div>
+                            <h3 class="font-headline text-2xl text-primary mb-4">Unwavering Attention</h3>
+                            <p class="text-on-surface-variant leading-relaxed font-light">
+                                We reject the frantic pace of modern healthcare. At Firdaus Green Health Centre, every consultation is an unhurried dialogue, ensuring every nuance of your wellbeing is heard and understood.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8 items-start">
+                        <span class="text-primary font-headline text-2xl opacity-40">02</span>
+                        <div>
+                            <h3 class="font-headline text-2xl text-primary mb-4">Holistic Medicine</h3>
+                            <p class="text-on-surface-variant leading-relaxed font-light">
+                                We honor the space between diagnosis and treatment. We treat the whole individual, allowing nature and science to work in quiet harmony for your complete wellbeing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 2: Our Services -->
+<section class="py-32 bg-surface-container-low relative overflow-hidden" id="clinics">
+    <div class="washi-texture absolute inset-0"></div>
+    <div class="max-w-screen-2xl mx-auto px-10 relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+            <div class="max-w-xl">
+                <span class="font-label uppercase tracking-widest text-secondary text-xs mb-4 block">Specialized Care</span>
+                <h2 class="font-headline text-4xl md:text-5xl text-primary">Our Clinics</h2>
+            </div>
+            <p class="text-on-surface-variant max-w-sm font-light">Curated medical services delivered with clinical precision and compassionate care.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-surface p-12 rounded-xl group hover:bg-primary transition-all duration-700 hover:-translate-y-2">
+                <div class="mb-10 text-primary group-hover:text-on-primary transition-colors duration-700">
+                    <span class="material-symbols-outlined text-4xl">clinical_notes</span>
+                </div>
+                <h3 class="font-headline text-2xl mb-6 text-primary group-hover:text-on-primary transition-colors duration-700">General Practice</h3>
+                <p class="text-on-surface-variant group-hover:text-on-primary/80 mb-10 font-light leading-relaxed transition-colors duration-700">
+                    Comprehensive family medicine focused on longevity and preventative care for the whole family.
+                </p>
+                <a class="text-primary group-hover:text-on-primary font-label uppercase tracking-widest text-xs flex items-center gap-2" href="#">
+                    Explore <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-surface p-12 rounded-xl group hover:bg-primary transition-all duration-700 hover:-translate-y-2">
+                <div class="mb-10 text-primary group-hover:text-on-primary transition-colors duration-700">
+                    <span class="material-symbols-outlined text-4xl">psychology</span>
+                </div>
+                <h3 class="font-headline text-2xl mb-6 text-primary group-hover:text-on-primary transition-colors duration-700">ADHD Pathways</h3>
+                <p class="text-on-surface-variant group-hover:text-on-primary/80 mb-10 font-light leading-relaxed transition-colors duration-700">
+                    Specialized neurodivergent care utilizing focused environments and mindful clinical assessments.
+                </p>
+                <a class="text-primary group-hover:text-on-primary font-label uppercase tracking-widest text-xs flex items-center gap-2" href="#">
+                    Explore <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-surface p-12 rounded-xl group hover:bg-primary transition-all duration-700 hover:-translate-y-2">
+                <div class="mb-10 text-primary group-hover:text-on-primary transition-colors duration-700">
+                    <span class="material-symbols-outlined text-4xl">vitals</span>
+                </div>
+                <h3 class="font-headline text-2xl mb-6 text-primary group-hover:text-on-primary transition-colors duration-700">Health Screenings</h3>
+                <p class="text-on-surface-variant group-hover:text-on-primary/80 mb-10 font-light leading-relaxed transition-colors duration-700">
+                    Deep-dive diagnostics utilizing advanced imaging within a restorative sanctuary atmosphere.
+                </p>
+                <a class="text-primary group-hover:text-on-primary font-label uppercase tracking-widest text-xs flex items-center gap-2" href="#">
+                    Explore <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 3: Patient Testimonial -->
+<section class="relative py-40 overflow-hidden" id="services">
+    <div class="absolute inset-0 z-0">
+        <img class="w-full h-full object-cover opacity-10" alt="Calming green background texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyqVYCHuTZxZwMcc1B_doMGSHhDa0kVvIgb2zDAKiXIRUzQgqFMdFyUPHvoRwF7h0Ikf9aoctcF0WT1--PbpcuMPtum9H8l80pyd3MlvoIwj4sAxZ_4Ob2OeNemKkJvRD14hx7ZnysOVfTsSUTSPzuRBNTmRham_MZLKQ421u-ga6l8NZ-8wv2yI80PfSTIGCsMA-uyfC6tSuj1CbrNpFAUhSDObYp1wztdOD81hDRcOJyU8xLwzcKRgwJOXf8LlC9T-C8zSmwTp4"/>
+    </div>
+    <div class="container mx-auto px-10 relative z-10 flex justify-center">
+        <div class="max-w-4xl text-center">
+            <div class="flex justify-center mb-12">
+                <span class="font-headline text-8xl text-primary/20 leading-none">"</span>
+            </div>
+            <blockquote class="font-headline text-3xl md:text-5xl text-primary leading-tight mb-12 italic font-light">
+                At Firdaus Green Health Centre, I didn't just receive a prescription. I found a space to breathe, a team that listened, and a path back to my own centre.
+            </blockquote>
+            <cite class="font-label uppercase tracking-widest text-secondary text-sm not-italic">— A Grateful Patient</cite>
+        </div>
+    </div>
+</section>
+
+<!-- Section 4: Register With Us -->
+<section class="py-32 bg-primary text-on-primary" id="register">
+    <div class="max-w-screen-xl mx-auto px-10">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="font-headline text-5xl md:text-6xl mb-8 leading-tight">Register With Us</h2>
+                <p class="text-on-primary/80 text-xl font-light leading-relaxed mb-12">
+                    Begin your journey to a more mindful healthcare experience. Firdaus Green Health Centre welcomes new patients seeking a deeper connection to their wellbeing.
+                </p>
+                <div class="flex flex-col gap-6 max-w-md">
+                    <input class="bg-transparent border-b border-on-primary/30 py-4 font-body text-lg focus:outline-none focus:border-on-primary transition-colors placeholder:text-on-primary/40" placeholder="Email Address" type="email"/>
+                    <button class="bg-surface text-primary py-5 rounded-lg font-label uppercase tracking-[0.2em] text-sm hover:bg-surface-variant transition-colors">
+                        Register Interest
+                    </button>
+                </div>
+            </div>
+            <div class="hidden lg:block">
+                <div class="relative">
+                    <img class="w-full rounded-xl aspect-square object-cover opacity-80 mix-blend-screen" alt="Person in a calming sunlit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGWXSYJGA9nOI8h6zu4ivfDbs-cGbg3eN6-kMO1FJFG90lqfjckM_lQH-3uvTEi5gbKSpHdmRG08deFrECXeT9LFCtAHj6sK-HU5F2mJwUaHS8DhiMhjTenTR2Qdwh5f_qa_hW6kmgsWFXJZaTOO1XTrbwWGb_X3_zdXSvc-9Ghb9Wr8fJQWc5X8KRxAxy2qQHGX5enUp4XscPFXRXepqPTog7t1NtlBiIAKnWNwL9TiQv9irEB0yJ9p6Dh0Gjx5zQEZZf9qGy7dU"/>
+                    <div class="absolute inset-0 border-[20px] border-primary-container/20 rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#FBF9F5] dark:bg-stone-900 w-full py-20 px-10 border-t border-[#EFEEEA] dark:border-stone-800">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-screen-2xl mx-auto">
+        <div class="text-lg font-serif italic text-[#344529] font-headline">
+            Firdaus Green Health Centre
+        </div>
+        <div class="flex gap-10 font-['Manrope'] font-light tracking-widest text-xs uppercase">
+            <a class="text-[#566342] opacity-60 hover:opacity-100 transition-opacity duration-300" href="#">Privacy</a>
+            <a class="text-[#566342] opacity-60 hover:opacity-100 transition-opacity duration-300" href="#">Terms</a>
+            <a class="text-[#566342] opacity-60 hover:opacity-100 transition-opacity duration-300" href="#">Accessibility</a>
+            <a class="text-[#566342] opacity-60 hover:opacity-100 transition-opacity duration-300" href="#">Contact</a>
+        </div>
+        <div class="font-['Manrope'] font-light tracking-widest text-[10px] uppercase text-[#566342] opacity-60">
+            &copy; 2026 Firdaus Green Health Centre. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
